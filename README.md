@@ -15,6 +15,12 @@ statistical analysis for psychology research.
 
 The dataset in the script is illustrative example data, not real research data.
 
+- `deviation-coding-notes.md` — personal learning notes on deviation
+  (centre) coding (-0.5 / +0.5) for 2x2 designs with interactions in
+  linear mixed models: why the position of 0 decides whether a
+  coefficient is a main effect or a simple effect, and how to set the
+  contrasts in R.
+
 ## Requirements
 
 R with `dplyr` and `ggplot2`. Optional: `readr` (CSV export), `car`
